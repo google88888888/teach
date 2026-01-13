@@ -10,7 +10,7 @@
   "author": "qk4",
   "license": "ISC",
   "dependencies": {
-    "express": "^4.15.2",
+    "express": "^4.22.1",
     "socket.io": "^1.7.3"
   },
   "devDependencies": {},
